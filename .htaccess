@@ -1,13 +1,11 @@
 # Turn on the rewrite engine
-# ری رائٹ انجن کو آن کریں
 RewriteEngine On
 
 # Redirect all requests from root to the public directory
-# تمام درخواستوں کو روٹ سے پبلک ڈائریکٹری کی طرف موڑ دیں
 RewriteRule ^$ public/index.php [L]
 
 # Handle all other paths (e.g., login, register) by pointing them to public folder
-# دیگر تمام راستوں کو پبلک فولڈر کی طرف منتقل کریں
+
 RewriteCond %{REQUEST_URI} !^/public/
 RewriteRule ^(.*)$ public/$1 [L]
 
